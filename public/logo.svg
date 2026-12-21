@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5aa9de"/>
+      <stop offset="55%" stop-color="#3f5bb5"/>
+      <stop offset="100%" stop-color="#292f87"/>
+    </linearGradient>
+    <path id="topArc" d="M 42,150 A 108 108 0 0 1 258 150"/>
+    <path id="bottomArc" d="M 42,150 A 108 108 0 0 0 258 150"/>
+  </defs>
+
+  <rect width="300" height="300" fill="#000"/>
+
+  <!-- side accent arcs -->
+  <path d="M 22,88 A 100 100 0 0 0 22,212" stroke="#f7941d" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M 33,96 A 88 88 0 0 0 33,204" stroke="#4caf3f" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 278,88 A 100 100 0 0 1 278,212" stroke="#4caf3f" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M 267,96 A 88 88 0 0 1 267,204" stroke="#f7941d" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- blue disc -->
+  <circle cx="150" cy="150" r="94" fill="url(#blueGrad)"/>
+
+  <!-- stylized atom / network -->
+  <g stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M150,58 C116,88 96,126 106,170"/>
+    <path d="M150,58 C184,88 204,126 194,170"/>
+    <path d="M150,58 C112,94 150,138 116,176"/>
+    <path d="M150,58 C188,94 150,138 184,176"/>
+    <path d="M150,58 C132,100 168,100 150,146"/>
+    <path d="M106,170 C136,150 164,150 194,170"/>
+    <path d="M116,176 C136,162 164,162 184,176"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="150" cy="58" r="5"/>
+    <circle cx="106" cy="170" r="5"/>
+    <circle cx="194" cy="170" r="5"/>
+    <circle cx="116" cy="176" r="4.5"/>
+    <circle cx="184" cy="176" r="4.5"/>
+    <circle cx="150" cy="146" r="4.5"/>
+  </g>
+
+  <!-- core text -->
+  <text x="150" y="136" text-anchor="middle" fill="#fff"
+        font-family="'Noto Sans Devanagari','Nirmala UI','Devanagari Sangam MN',sans-serif"
+        font-size="24" font-weight="600">भा प अ कें</text>
+  <text x="150" y="176" text-anchor="middle" fill="#fff"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="38" font-weight="700" letter-spacing="2">BARC</text>
+
+  <!-- curved motto text -->
+  <text fill="#9a9a9a" font-family="'Noto Sans Devanagari','Nirmala UI',sans-serif"
+        font-size="17" font-weight="700">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">राष्ट्र की सेवा में परमाणु</textPath>
+  </text>
+  <text fill="#9a9a9a" font-family="Arial, Helvetica, sans-serif"
+        font-size="14.5" font-weight="700" letter-spacing="0.5">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">ATOMS IN THE SERVICE OF THE NATION</textPath>
+  </text>
+</svg>
